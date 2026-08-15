@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expo App Workflow"
+  short_description: "Build small Expo apps with consistent structure"
+  default_prompt: "Use $expo-app-workflow to structure and implement this Expo app after I give the start signal."
