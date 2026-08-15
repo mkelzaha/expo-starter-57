@@ -6,9 +6,10 @@
 2. Compact brief
 3. Project architecture
 4. Implementation loop
-5. UI foundations
-6. State and dependencies
-7. Shared artifact boundaries
+5. Screen and feature tasks
+6. UI foundations
+7. State and dependencies
+8. Shared artifact boundaries
 
 ## Principles
 
@@ -62,6 +63,10 @@ user action -> UI -> state -> persistence/native behavior -> visible result
 Do not build an entire component library, database layer, navigation tree, or service layer for anticipated future requirements.
 
 The workflow does not prescribe tests, quality gates, coverage, or mandatory review checklists. The agent may perform safe checks needed to verify its own changes, but must not turn them into project policy.
+
+## Screen and feature tasks
+
+Read [feature-development.md](feature-development.md) completely before planning or implementing any screen, route, or feature. It translates the starter's `PROJECT_STRUCTURE.md` conventions into an operational placement and implementation workflow. `PROJECT_STRUCTURE.md` remains authoritative if the two ever disagree.
 
 ## UI foundations
 

@@ -1,6 +1,6 @@
 ---
 name: expo-app-workflow
-description: Build small, opinionated React Native apps with Expo using a reusable personal workflow and starter repository. Use when planning or starting a greenfield Expo app, cloning the personal Expo starter, structuring routes and features, implementing a complete screen or vertical slice, applying typed themes and shared UI primitives, choosing app dependencies, or deliberately updating the personal Expo workflow or starter.
+description: Build small, opinionated React Native apps with Expo using a reusable personal workflow and starter repository. Use when planning or starting a greenfield Expo app, cloning the personal Expo starter, deciding where Expo code belongs, implementing or reviewing screens, routes, features, state, native behavior, typed themes, or shared UI primitives, choosing app dependencies, or deliberately updating the personal Expo workflow or starter.
 ---
 
 # Expo App Workflow
@@ -26,9 +26,15 @@ npx skills@latest add expo/skills --skill '*'
 
 Do not run this installation command on the user's behalf unless they explicitly ask. Continue once the skills are available.
 
-## Read the workflow
+## Read required documents
 
-Read [references/workflow.md](references/workflow.md) before planning structure, starting an app, or implementing product code. Read [references/starter.md](references/starter.md) only when creating a new project or updating the starter.
+Read [references/workflow.md](references/workflow.md) completely before planning structure, starting an app, or implementing product code.
+
+For every task that adds or changes a screen, route, or feature, also read [references/feature-development.md](references/feature-development.md) completely before planning the change or editing files. This is mandatory task guidance, not optional background reading.
+
+When working inside the starter or an app cloned from it, read the repository's `AGENTS.md` and `PROJECT_STRUCTURE.md` completely. Treat `PROJECT_STRUCTURE.md` as the architecture authority and the feature-development reference as its operational companion. If they disagree, follow `PROJECT_STRUCTURE.md` and call out the mismatch rather than silently choosing a new convention.
+
+Read [references/starter.md](references/starter.md) only when creating a new project or updating the starter.
 
 Use relevant installed Expo skills for version-specific procedures instead of copying their documentation here:
 
@@ -55,6 +61,7 @@ Use the local fallback in [references/starter.md](references/starter.md) only be
 
 ## Build product code
 
+- Follow [references/feature-development.md](references/feature-development.md) for the placement and implementation sequence of every screen, route, or feature task.
 - Treat a complete screen as a useful milestone and a vertical slice as the default implementation unit.
 - Keep Expo Router files route-only.
 - Place product behavior and private UI in feature folders.
